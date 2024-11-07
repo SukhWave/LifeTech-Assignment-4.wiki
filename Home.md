@@ -23,5 +23,5 @@ LifeTech’s suite of innovative software products aims to improve human health 
 
 <h2>License 📜🔒</h2>
 
-This project is licensed under [License] 
+This project is licensed under [License] (https://github.com/SukhWave/LifeTech-Assignment-4?tab=MIT-1-ov-file)
 
