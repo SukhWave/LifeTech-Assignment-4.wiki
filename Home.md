@@ -1,6 +1,7 @@
 # Welcome to the LifeTech-Assignment-4 wiki 😄 
 
 <h2>Introduction 🌱💡💻</h2>
+
 LifeTech is an innovative software company on a mission to revolutionize the way individuals approach their health and well-being. By integrating the latest advancements in artificial intelligence, machine learning, and big data analytics, LifeTech has created a suite of personalized solutions that address the physical, mental, and environmental aspects of health. With a focus on empowering individuals to take proactive control of their well-being, LifeTech’s software offerings not only help users optimize their health but also contribute to a more sustainable and resilient lifestyle.
 
 <h2>Key Software Offerings 🧠💪🌍</h2>
