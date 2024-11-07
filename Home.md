@@ -23,5 +23,5 @@ LifeTech’s suite of innovative software products aims to improve human health 
 
 <h2>License 📜🔒</h2>
 
-This project is licensed under [MIT](https://opensource.org/license/mit)
+This project is licensed under [MIT License](https://opensource.org/license/mit)
 
